@@ -1,0 +1,54 @@
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+}
+
+.drawer {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 420px;
+  height: 100%;
+  background: #fff;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: -3px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.close-btn {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.drawer-header {
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 10px;
+}
+
+.cuisine {
+  color: #666;
+  margin-top: -10px;
+}
+
+.drawer-section {
+  margin-top: 15px;
+}
+
+.time-breakup {
+  font-size: 14px;
+  color: #555;
+}
+
+.external-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #2563eb;
+  text-decoration: underline;
+}
